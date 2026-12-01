@@ -4,6 +4,10 @@
 *.so
 *.dylib
 
+.codg
+.v0
+test0
+
 # Test binary, build with `go test -c`
 *.test
 
